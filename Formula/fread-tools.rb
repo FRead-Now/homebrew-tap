@@ -1,27 +1,27 @@
 class FreadTools < Formula
   desc "FRead's editor tools: the ingest commands, fread-admin and fux snippets"
   homepage "https://github.com/FRead-Now/fread-tools"
-  version "0.4.2"
+  version "0.5.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/FRead-Now/fread-tools/releases/download/v0.4.2/fread-tools-0.4.2-darwin-arm64.tar.gz"
-      sha256 "22fdfce299fed54a8da78d446ecf75452973eba62fba612876e0047b12767279"
+      url "https://github.com/FRead-Now/fread-tools/releases/download/v0.5.0/fread-tools-0.5.0-darwin-arm64.tar.gz"
+      sha256 "c6401701567a253696f102617572785c81fb450d35588ec5fcfcd79d6190164b"
     end
     on_intel do
-      url "https://github.com/FRead-Now/fread-tools/releases/download/v0.4.2/fread-tools-0.4.2-darwin-amd64.tar.gz"
-      sha256 "5c0d6b068184aa2a864d3535ee64e146dc2c99806ed2bf09418ca320eed44319"
+      url "https://github.com/FRead-Now/fread-tools/releases/download/v0.5.0/fread-tools-0.5.0-darwin-amd64.tar.gz"
+      sha256 "6d1e866c0c4b396c065f7913705f73763e8611abee609794b148f36757fe520c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/FRead-Now/fread-tools/releases/download/v0.4.2/fread-tools-0.4.2-linux-arm64.tar.gz"
-      sha256 "b3d77ffb50f3c613318d7d3ccb5e47e34d0447ccae35335caad6e0bd0a9496d3"
+      url "https://github.com/FRead-Now/fread-tools/releases/download/v0.5.0/fread-tools-0.5.0-linux-arm64.tar.gz"
+      sha256 "24bc3310e9dc6e51876d95f0bbdd9ae655eaf365cff253ac308f942f1048a9d7"
     end
     on_intel do
-      url "https://github.com/FRead-Now/fread-tools/releases/download/v0.4.2/fread-tools-0.4.2-linux-amd64.tar.gz"
-      sha256 "3543060069ccf0deb8a0d4ea628ed1f8160581feb971befdf735a014afac15f8"
+      url "https://github.com/FRead-Now/fread-tools/releases/download/v0.5.0/fread-tools-0.5.0-linux-amd64.tar.gz"
+      sha256 "7032ef168858318b76c51fcc17cc2ea2c36a3b62c053495951ced525e9e88938"
     end
   end
 
@@ -35,7 +35,7 @@ class FreadTools < Formula
 
   def caveats
     <<~EOS
-      These tools serve the working catalog at schema 55 and need fux 0.7.0
+      These tools serve the working catalog at schema 56 and need fux 0.7.0
       or later for FRead's snippet library. They reach the catalog only with the
       database credentials and network access the operator gives you.
     EOS
@@ -45,7 +45,7 @@ class FreadTools < Formula
   # bare X.Y.Z Homebrew compares, hence the explicit "v".
   test do
     %w[ingest-gutenberg-html ingest-override ingest-work ingest-notes ingest-audiobook fread-admin].each do |tool|
-      assert_equal "#{tool} v#{version} (schema 55)", shell_output("#{bin}/#{tool} --version").strip
+      assert_equal "#{tool} v#{version} (schema 56)", shell_output("#{bin}/#{tool} --version").strip
     end
     assert_path_exists share/"fux/snippets.d/fread.xml"
     # fux 0.7 lists every library it loaded, and exits 1 on any file's problem:
