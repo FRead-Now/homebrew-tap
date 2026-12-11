@@ -1,27 +1,27 @@
 class FreadTools < Formula
   desc "FRead's editor tools: the ingest commands, fread-admin and fux snippets"
   homepage "https://github.com/FRead-Now/fread-tools"
-  version "0.7.0"
+  version "0.8.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/FRead-Now/fread-tools/releases/download/v0.7.0/fread-tools-0.7.0-darwin-arm64.tar.gz"
-      sha256 "c74ec115dffd1edb738b1b7f51062fe1ce075b7ecd22990cca4a20ebd7c242b3"
+      url "https://github.com/FRead-Now/fread-tools/releases/download/v0.8.0/fread-tools-0.8.0-darwin-arm64.tar.gz"
+      sha256 "8952d1c54eeb6f5d5b4c2e4f21bb90634be7c9023d05dbad64f7cee9d2669e4d"
     end
     on_intel do
-      url "https://github.com/FRead-Now/fread-tools/releases/download/v0.7.0/fread-tools-0.7.0-darwin-amd64.tar.gz"
-      sha256 "463b2ce438d5d7cc54dc674f52e65aad08ef1389af25bc2dcf18175d2400c88b"
+      url "https://github.com/FRead-Now/fread-tools/releases/download/v0.8.0/fread-tools-0.8.0-darwin-amd64.tar.gz"
+      sha256 "568fcf1285f57041612baf189e709ddc5b00b035667c7c8180450f525b675e5e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/FRead-Now/fread-tools/releases/download/v0.7.0/fread-tools-0.7.0-linux-arm64.tar.gz"
-      sha256 "970427c6ec8a2be511bfbe1038efa2c8408b18d96f48624b5901f28d67e4382a"
+      url "https://github.com/FRead-Now/fread-tools/releases/download/v0.8.0/fread-tools-0.8.0-linux-arm64.tar.gz"
+      sha256 "aae9f06f128fa78ace8dd58e7177ba5244b69716adca16c5fe172d8eaaf44aff"
     end
     on_intel do
-      url "https://github.com/FRead-Now/fread-tools/releases/download/v0.7.0/fread-tools-0.7.0-linux-amd64.tar.gz"
-      sha256 "5a60abaefe10c1f7f4bc7575a4dff0e9c0b71c2aa2d8aab489e83633376d7555"
+      url "https://github.com/FRead-Now/fread-tools/releases/download/v0.8.0/fread-tools-0.8.0-linux-amd64.tar.gz"
+      sha256 "73a75112b2e1a6641e022f88a83114781529a0de1270a6193e937984b8cda99b"
     end
   end
 
